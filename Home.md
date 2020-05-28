@@ -2,5 +2,5 @@ Welcome to the TORMES wiki!
 
 <br>
 
-**Customize reports**
-[Render customized reports](https://github.com/nmquijada/tormes/wiki/Rendering-customized-reports)
+## Customize reports
+  * [How to customize pangenome trees from tormes-report](https://github.com/nmquijada/tormes/wiki/How-to-customize-pangenome-trees-from-the-report)
