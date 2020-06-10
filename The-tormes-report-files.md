@@ -25,4 +25,13 @@ For unzipping *report_files.tgz*, type:
 
 ``` tar xzf report_files.tgz```  
 
-Now, a directory (*report_files*) will appear and the zipped *report_files.tgz* will remain too
+Now, a directory (*report_files*) will appear and the zipped *report_files.tgz* will remain too. By looking to the content of the *report_files* directory, you will find the following files (I will sort them in this wiki according to their appearence possition in the *tormes_report.html*):  
+
+#### Samples description  
+- **metadata.txt**: the same information that was parsed to the ```-m/--metadata``` option in TORMES)
+#### Assembly analysis
+
+
+
+- accessory_binary_genes.fa.newick (newick file with the information of the pangenome tree based on presence/absence of genes between the isolates)
+- core_gene_alignment.newick (newick file with the information of pangenome tree based on core-genome-SNP distances)
