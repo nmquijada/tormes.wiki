@@ -2,6 +2,10 @@ Welcome to the TORMES wiki!
 
 <br>
 
+\* *The content of this wiki refers to TORMES version 1.1*
+
+<br>
+
 ## Before starting
   * [The adapters file](https://github.com/nmquijada/tormes/wiki/The-adapters-file)
 
