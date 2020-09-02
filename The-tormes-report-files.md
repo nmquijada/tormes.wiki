@@ -1,6 +1,4 @@
 *under development*  
-*Last modification 10-06-2020*  
-\* *The content of this wiki refers to TORMES v1.1*
 
 <br>
 
