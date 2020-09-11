@@ -2,7 +2,7 @@ Welcome to the TORMES wiki!
 
 <br>
 
-\* *The content of this wiki refers to TORMES version 1.1*
+\* *The content of this wiki refers to TORMES version 1.2.0*
 
 <br>
 
