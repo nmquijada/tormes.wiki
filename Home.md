@@ -1,4 +1,9 @@
-Welcome to the TORMES wiki!
+Welcome to the **TORMES Wiki**!  
+
+<br>
+
+This Wiki is intended to provide further information regarding the different uses and options of the TORMES pipeline so you can get the most of it.  
+If you think of any further section that might be interesting to discuss or describe in detail, please open an issue in https://github.com/nmquijada/tormes/issues.
 
 <br>
 
