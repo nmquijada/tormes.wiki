@@ -15,5 +15,6 @@ Welcome to the TORMES wiki!
   * [Installing and using custom nucleotide databases in TORMES](https://github.com/nmquijada/tormes/wiki/Using-custom-nucleotide-databases-in-TORMES)
 
 <br>
+
 ## Customize reports
   * [The tormes-report files](https://github.com/nmquijada/tormes/wiki/The-tormes-report-files)
