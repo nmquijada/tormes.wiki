@@ -17,7 +17,7 @@ If you think of any further section that might be interesting to discuss or desc
 <br>
 
 ## Particular uses of TORMES
-  * [Installing and using custom nucleotide databases in TORMES](https://github.com/nmquijada/tormes/wiki/Using-custom-nucleotide-databases-in-TORMES)
+  * [Installing and using custom nucleotide databases in TORMES](https://github.com/nmquijada/tormes/wiki/Installing-and-using-custom-nucleotide-databases-in-TORMES)
 
 <br>
 
