@@ -13,6 +13,7 @@ If you think of any further section that might be interesting to discuss or desc
 
 ## Before starting
   * [The adapters file](https://github.com/nmquijada/tormes/wiki/The-adapters-file)
+  * [How to cite TORMES and the included software](https://github.com/nmquijada/tormes/wiki/How-to-cite-TORMES-and-the-included-software)
 
 <br>
 
