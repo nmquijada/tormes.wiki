@@ -12,6 +12,7 @@ If you think of any further section that might be interesting to discuss or desc
 <br>
 
 ## Before starting
+  * [Shortcut to generate the metadata file for TORMES](https://github.com/nmquijada/tormes/wiki/Shortcut-to-generate-the-metadata-file-for-TORMES)
   * [The adapters file](https://github.com/nmquijada/tormes/wiki/The-adapters-file)
   * [How to cite TORMES and the included software](https://github.com/nmquijada/tormes/wiki/How-to-cite-TORMES-and-the-included-software)
 
@@ -23,4 +24,4 @@ If you think of any further section that might be interesting to discuss or desc
 <br>
 
 ## Customize reports
-  * [The tormes-report files](https://github.com/nmquijada/tormes/wiki/The-tormes-report-files)
+  * [The tormes-report files (under develoment...)](https://github.com/nmquijada/tormes/wiki/The-tormes-report-files)
