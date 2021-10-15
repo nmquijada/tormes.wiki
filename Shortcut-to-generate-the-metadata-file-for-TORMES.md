@@ -6,20 +6,22 @@ Learning how to generate the required metadata (and similar) files for the diffe
 
 
 The [metadata file for TORMES](https://github.com/nmquijada/tormes#obligatory-options) requires at least 3 tab-separated fields (4th and so on are optional):
- - First column must me called `Samples` and harbor samples names (avoid naming your samples with special characters (such $, \*, /, \, |, ^,...) and spaces or names composed only by numbers). If you need further information about special characters in Linux, please visit this [webpage](https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html).
- - Second column must be called `Read1` and harbor the path to the R1 (forward) reads (either fastq or fastq.gz). In the case you would like to include already assembled genomes in your analysis (with or without raw sequencing reads samples in the same analysis), this column has to contain the word "GENOME" (beware the capital letters!) for the already assembled genomes samples.
- - Third column must be called `Read2` and harbor the path to the R2 (reverse) reads (either fastq or fastq.gz). In the case you are including already assembled genomes in your analysis, this column must harbor the path to the genome (in FASTA format).
- - Fourth (and so on) columns are descriptive. The information included here is not needed for TORMES to work but will be included in the interactive report. You can add as many description columns as needed (including information such as isolation date or source, different codification of each sample, *etc*.). Spaces can be added here.
+ - **First column** must me called `Samples` and harbor samples names (avoid naming your samples with special characters (such $, \*, /, \, |, ^,...) and spaces or names composed only by numbers). If you need further information about special characters in Linux, please visit this [webpage](https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html).
+ - **Second colum**n must be called `Read1` and harbor the path to the R1 (forward) reads (either fastq or fastq.gz). In the case you would like to include already assembled genomes in your analysis (with or without raw sequencing reads samples in the same analysis), this column has to contain the word "GENOME" (beware the capital letters!) for the already assembled genomes samples.
+ - **Third column** must be called `Read2` and harbor the path to the R2 (reverse) reads (either fastq or fastq.gz). In the case you are including already assembled genomes in your analysis, this column must harbor the path to the genome (in FASTA format).
+ - **Fourth (and so on) columns** are descriptive. The information included here is not needed for TORMES to work but will be included in the interactive report. You can add as many description columns as needed (including information such as isolation date or source, different codification of each sample, *etc*.). Spaces can be added here.
 
 <br>
 
 If you run ```tormes example-metadata```, a "samples_metadata.txt" file will be created in your output directory and will look like this:
 
-Samples | Read1 | Read2 | Description1 | Description2 |
-------- | ----- | ----- | ------------ | ------------ |
-Sample1 | PATH to Forward read  | Path to Reverse read | Description 1 of Sample 1 | Description 2 of Sample 1 |
-Sample2 | PATH to Forward read  | Path to Reverse read | Description 1 of Sample 2 | Description 2 of Sample 2 |
-Sample3 | GENOME | PATH to genome | Description 1 of Sample 3 | Description 2 of Sample 3 |
+```
+Samples Read1                      Read2                       Description              Use_as_many_descrpition_colums_as_wanted
+Sample1 Directory1/S1_R1.fastq.gz  Directory1/S1_R2.fastq.gz   E.coli isolated in 2018  Colistin resistant
+Sample2 Directory1/S2_R1.fastq.gz  Directory1/S2_R2.fastq.gz   E.coli isolated in 2017  Aminoglycoside resistant
+Sample3 GENOME                     Directory2/genome3.fasta    E.coli isolated in 2019  Colistin resistant
+```
+
 
 This template file can be manually edited to customize your own metadata file.
 
